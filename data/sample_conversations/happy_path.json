@@ -1,0 +1,25 @@
+{
+  "conversation_id":"e5a83a12-a9cf-4468-9873-4bfa766acc9a",
+  "status":"qualified",
+  "language":"en",
+  "description":"Happy path: qualified mobile field technician completes the screening",
+  "turns":[
+    {"role":"assistant","message":"Hi! I'm the AsterVale screening assistant for mobile field technicians. What's your full name?","stage":"greeting"},
+    {"role":"user","message":"My name is Elliot Morgan"},
+    {"role":"assistant","message":"Nice to meet you, Elliot. Do you hold a valid driver's license?","stage":"license","extracted":{"full_name":"Elliot Morgan"}},
+    {"role":"user","message":"Yes, I have a valid license"},
+    {"role":"assistant","message":"Great. Which city do you currently live in?","stage":"city","extracted":{"driver_license":true}},
+    {"role":"user","message":"I live in Manchester"},
+    {"role":"assistant","message":"Manchester is in our service area. What availability do you have: full-time, part-time, or weekends?","stage":"availability","extracted":{"city_zone":"Manchester"}},
+    {"role":"user","message":"I am available full-time"},
+    {"role":"assistant","message":"Thanks. Which schedule do you prefer: morning, afternoon, evening, or flexible?","stage":"schedule","extracted":{"availability":"full-time"}},
+    {"role":"user","message":"Morning works best for me"},
+    {"role":"assistant","message":"Got it. How many years of mobile field-service experience do you have?","stage":"experience_years","extracted":{"preferred_schedule":"morning"}},
+    {"role":"user","message":"I have four years of experience using FieldNest and WorkRelay"},
+    {"role":"assistant","message":"Thanks, that is useful experience. When could you start?","stage":"start_date","extracted":{"experience_years":4,"experience_platforms":["FieldNest","WorkRelay"]}},
+    {"role":"user","message":"I can start on 2026-09-01"},
+    {"role":"assistant","message":"Excellent, Elliot Morgan. An AsterVale recruiter will be in touch within two business days to discuss next steps for the field technician role.","stage":"closing"}
+  ],
+  "extracted_data":{"full_name":"Elliot Morgan","driver_license":true,"city_zone":"Manchester","availability":"full-time","preferred_schedule":"morning","experience_years":4,"experience_platforms":["FieldNest","WorkRelay"],"start_date":"2026-09-01","disqualification_reason":null,"sentiment_history":["positive","positive","positive","positive","positive","positive","positive"]},
+  "summary":"Elliot Morgan completed the AsterVale mobile field-technician screening and appears qualified. He has a valid driver's license, lives in Manchester, is available full-time with a morning preference, and reports four years of experience using FieldNest and WorkRelay. He can start on 2026-09-01."
+}

@@ -1,0 +1,15 @@
+{
+  "conversation_id": "1a133a8a-c6ba-4bd2-b057-50af4a1e492a",
+  "status": "disqualified",
+  "language": "en",
+  "description": "Early disqualification: candidate does not have a driver's license",
+  "turns": [
+    {"role":"assistant","message":"Hi! I'm the AsterVale screening assistant for mobile field technicians. What's your full name?","stage":"greeting"},
+    {"role":"user","message":"Hello, I am Priya Nair"},
+    {"role":"assistant","message":"Nice to meet you, Priya. Do you hold a valid driver's license?","stage":"license","extracted":{"full_name":"Priya Nair"}},
+    {"role":"user","message":"No, I do not have one"},
+    {"role":"assistant","message":"Thank you for your interest in AsterVale, Priya Nair. A valid driver's license is required for mobile field-service work, so we cannot continue this screening. We wish you well.","stage":"license"}
+  ],
+  "extracted_data":{"full_name":"Priya Nair","driver_license":false,"city_zone":null,"availability":null,"preferred_schedule":null,"experience_years":null,"experience_platforms":[],"start_date":null,"disqualification_reason":"no_license","sentiment_history":["positive","neutral"]},
+  "summary":"Priya Nair was screened for a mobile field-technician role at AsterVale and was disqualified because a valid driver's license was not confirmed. No other qualification signals were collected."
+}

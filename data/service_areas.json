@@ -1,0 +1,32 @@
+{
+  "cities": [
+    "London",
+    "Birmingham",
+    "Manchester",
+    "Glasgow",
+    "Liverpool",
+    "Leeds",
+    "Bristol",
+    "Edinburgh",
+    "Sheffield",
+    "Newcastle upon Tyne",
+    "Dublin",
+    "Cork",
+    "Limerick",
+    "Galway",
+    "Waterford",
+    "Drogheda",
+    "Swords",
+    "Dundalk",
+    "Bray",
+    "Kilkenny"
+  ],
+  "synonyms": {
+    "Brum": "Birmingham",
+    "Newcastle": "Newcastle upon Tyne",
+    "Dublin City": "Dublin",
+    "Cork City": "Cork",
+    "Galway City": "Galway",
+    "Limerick City": "Limerick"
+  }
+}

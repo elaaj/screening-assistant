@@ -1,0 +1,14 @@
+python-dotenv
+openai
+pydantic
+fastapi
+uvicorn
+rapidfuzz
+dateparser
+apscheduler
+loguru
+sentence-transformers
+numpy
+edge-tts
+faster-whisper
+python-multipart

@@ -1,0 +1,27 @@
+{
+  "conversation_id":"1e2071fc-3e2f-4a9e-b7cb-750916bc73bc",
+  "status":"qualified",
+  "language":"en",
+  "description":"Mid-screening FAQ interruption: candidate asks about equipment before continuing",
+  "turns":[
+    {"role":"assistant","message":"Hi! I'm the AsterVale screening assistant for mobile field technicians. What's your full name?","stage":"greeting"},
+    {"role":"user","message":"I am Chloe Bennett"},
+    {"role":"assistant","message":"Nice to meet you, Chloe. Do you hold a valid driver's license?","stage":"license","extracted":{"full_name":"Chloe Bennett"}},
+    {"role":"user","message":"Yes, I do"},
+    {"role":"assistant","message":"Thanks. Which city do you live in?","stage":"city","extracted":{"driver_license":true}},
+    {"role":"user","message":"I live in Dublin"},
+    {"role":"assistant","message":"Dublin is in our service area. What availability do you have: full-time, part-time, or weekends?","stage":"availability","extracted":{"city_zone":"Dublin"}},
+    {"role":"user","message":"Before I answer, do you provide tools and safety equipment?","language":"en"},
+    {"role":"assistant","message":"AsterVale supplies role-specific tools and safety equipment where required. Could you tell me whether you are available full-time, part-time, or weekends?","stage":"availability","language":"en"},
+    {"role":"user","message":"Full-time"},
+    {"role":"assistant","message":"Thanks. Which schedule do you prefer: morning, afternoon, evening, or flexible?","stage":"schedule","extracted":{"availability":"full-time"}},
+    {"role":"user","message":"Flexible"},
+    {"role":"assistant","message":"Understood. How many years of mobile field-service experience do you have?","stage":"experience_years","extracted":{"preferred_schedule":"flexible"}},
+    {"role":"user","message":"I have no previous field-service experience"},
+    {"role":"assistant","message":"That is fine; previous experience is not required for every assignment. When could you start?","stage":"start_date","extracted":{"experience_years":0}},
+    {"role":"user","message":"ASAP"},
+    {"role":"assistant","message":"Excellent, Chloe Bennett. An AsterVale recruiter will be in touch within two business days to discuss next steps for the field technician role.","stage":"closing","language":"en"}
+  ],
+  "extracted_data":{"full_name":"Chloe Bennett","driver_license":true,"city_zone":"Dublin","availability":"full-time","preferred_schedule":"flexible","experience_years":0,"experience_platforms":[],"start_date":"ASAP","disqualification_reason":null},
+  "summary":"Chloe Bennett completed a qualified AsterVale screening in English. She has a driver's license, lives in Dublin, is available full-time with a flexible schedule, and can start immediately. She asked an equipment FAQ question mid-screening and then continued normally."
+}

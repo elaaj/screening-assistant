@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="title desc">
+  <title id="title">AsterVale compass mark</title>
+  <desc id="desc">A compass needle inside a field-service badge</desc>
+  <rect width="48" height="48" rx="14" fill="#d98b16"/>
+  <circle cx="24" cy="24" r="14.5" fill="none" stroke="#08111f" stroke-width="2.5"/>
+  <path d="m30.8 17.2-4.1 9.5-9.5 4.1 4.1-9.5 9.5-4.1Z" fill="#08111f"/>
+  <circle cx="24" cy="24" r="2.1" fill="#d98b16"/>
+  <path d="M24 7.5v3M24 37.5v3M7.5 24h3M37.5 24h3" stroke="#08111f" stroke-width="2" stroke-linecap="round"/>
+</svg>
